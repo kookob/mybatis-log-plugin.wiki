@@ -1,3 +1,8 @@
+## 2.0.9
+* Code optimized.
+* The output separators "Preparing:" and "Parameters:" were changed to configurable.
+* Compatible with more parameter formats.
+
 ## 2.0.8
 * Support mybatis old version(3.0).
 * Add restore sql from text.
