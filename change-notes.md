@@ -1,3 +1,7 @@
+## 2.1.0
+* Fix active bug.
+* Fix tab closed bug.
+
 ## 2.0.9
 * Code optimized.
 * The output separators "Preparing:" and "Parameters:" were changed to configurable.
