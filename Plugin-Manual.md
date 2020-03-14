@@ -23,9 +23,9 @@
 
 ![plugin](https://raw.githubusercontent.com/kookob/mybatis-log-plugin/master/snapshot/format.png)
 ### Rerun
-- When the plugin is stopped. This button will enable the plugin.
+- Enable the plugin and reset the index num.
 ## Stop
-- Stop the plugin and no more filter sql logs.
+- Stop the plugin.
 
 ## Restore Sql(right-click menu)
 When the plugin is not enabled, you can select the console sql log and right-click "Restore Sql" menu to restore sql.
