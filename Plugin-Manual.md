@@ -1,0 +1,12 @@
+# MyBatis Log Plugin
+**Features**
+- Restore mybatis sql log to original whole sql.
+- It will generate executable sql statements with replace ? to the really param value.
+- Selected the "Filter" button to filter contents that don't wanna display.
+- Selected the "Format Sql" button to format the generate sql statements.
+- Select the console sql log and right-click "Restore Sql" menu to restore sql.
+
+## Plugin Snapshot
+
+
+## Button Features
