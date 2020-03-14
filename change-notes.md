@@ -1,3 +1,7 @@
+## 2020.3
+* Refactor the plugin.
+* Optimize code and performance.
+
 ## 2.1.0
 * Fix active bug.
 * Fix tab closed bug.
