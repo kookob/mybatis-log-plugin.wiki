@@ -10,7 +10,8 @@
 
 
 ## Button Features
-**Sql Text**: Restore sql from text.
+### Sql Text 
+- Restore sql from text.
 ### Filter
 - Config the prefix string 'Preparing:' and 'Parameters' to custom string.
 - Filter contents that don't wanna display.
@@ -20,3 +21,6 @@
 - When the plugin is stopped. This button will enable the plugin.
 ## Stop
 - Stop the plugin and no more filter sql logs.
+
+## Restore Sql(right-click menu)
+When the plugin is not enable, you can select the console sql log and right-click "Restore Sql" menu to restore sql.
