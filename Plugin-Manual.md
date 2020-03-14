@@ -24,7 +24,7 @@
 ![plugin](https://raw.githubusercontent.com/kookob/mybatis-log-plugin/master/snapshot/format.png)
 ### Rerun
 - Enable the plugin and reset the index num.
-## Stop
+### Stop
 - Stop the plugin.
 
 ## Restore Sql(right-click menu)
