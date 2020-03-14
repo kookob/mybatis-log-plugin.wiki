@@ -10,3 +10,13 @@
 
 
 ## Button Features
+**Sql Text**: Restore sql from text.
+### Filter
+- Config the prefix string 'Preparing:' and 'Parameters' to custom string.
+- Filter contents that don't wanna display.
+### Format Sql
+- Output beautiful formatted sql statements.
+### Rerun
+- When the plugin is stopped. This button will enable the plugin.
+## Stop
+- Stop the plugin and no more filter sql logs.
